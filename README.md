@@ -21,7 +21,7 @@ Hands-on lab work I'm building to move into IT helpdesk and, from there, cyberse
 | # | Project | Skills shown | Status |
 |---|---|---|---|
 | 1 | [Windows 11 Helpdesk Lab](projects/01-windows-helpdesk-lab/) | VM setup, driver install, Windows Update, backups, break/fix troubleshooting | In progress |
-| 2 | Ticketing system (osTicket / GLPI) | ITSM workflow, ticket documentation | Planned |
+| 2 | [Ticketing system (Jira Service Management)](projects/02-ticketing-system/) | ITSM workflow, incident vs. service request handling, ticket documentation | Complete |
 | 3 | Identity and account management (Entra ID) | User accounts, groups, password resets, MFA | Planned |
 | 4 | Network basics with Wireshark | DHCP, DNS, packet capture | Planned |
 | 5 | Security monitoring with Wazuh | Log monitoring, alerts, detection | Planned |
