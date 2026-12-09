@@ -25,7 +25,7 @@ Hands-on lab work I'm building to move into IT helpdesk and, from there, cyberse
 | 3 | Identity and account management (Entra ID) | User accounts, groups, password resets, MFA | Planned |
 | 4 | [Network basics with Wireshark](projects/04-network-basics/) | DNS, ICMP, TCP handshake, packet analysis | Complete |
 | 5 | Security monitoring with Wazuh | Log monitoring, alerts, detection | Planned |
-| 6 | Scripting (PowerShell / Bash) | Automation, log parsing | Planned |
+| 6 | [Scripting (PowerShell)](projects/06-scripting/) | Automation, bulk user creation, security log parsing | Complete |
 
 ## Featured write-ups
 - [Websites won't load: DNS troubleshooting](projects/01-windows-helpdesk-lab/dns-troubleshooting.md)
